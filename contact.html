@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ – Kem Tấn Thịnh</title>
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="contact">
+    <div id="site-header"></div>
+
+    <section class="ab-hero"><div class="container">
+        <h1>LIÊN HỆ</h1>
+        <p>Thông tin liên hệ và vị trí cửa hàng</p>
+    </div></section>
+
+    <div class="container">
+        <div class="ct-grid">
+            <div class="ck-box">
+                <h2>Thông tin liên hệ</h2>
+                <ul class="ct-list">
+                    <li><strong>Địa chỉ:</strong> <span id="ctDiaChi"></span></li>
+                    <li><strong>Hotline:</strong> <a id="ctTel" href="#"></a></li>
+                    <li><strong>Email:</strong> <a id="ctMail" href="#"></a></li>
+                </ul>
+                <!-- Thông tin lấy từ biến SITE ở đầu file js/common.js: sửa ở đó thì footer và trang này cùng đổi -->
+                <!-- <p class="ct-note"><strong>Lưu ý:</strong> địa chỉ cửa hàng và vị trí bản đồ bên cạnh đang là <strong>nội dung MẪU</strong>, chưa phải thông tin chính thức. Cần cập nhật khi đã xác định địa chỉ thật.</p> -->
+            </div>
+
+            <div class="ct-map">
+                <!-- ========== BẢN ĐỒ MẪU – CẦN THAY THẾ ==========
+                     Cách thay: mở Google Maps, tìm địa chỉ cửa hàng -> Chia sẻ -> Nhúng bản đồ -> sao chép nội dung src="..." của thẻ iframe
+                     và dán thay cho giá trị src bên dưới. Không cần API key.
+                     Hiện tại src chỉ trỏ tới "Thành phố Hồ Chí Minh" (vị trí mẫu, không phải địa chỉ cửa hàng). -->
+                     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.877710214195!2d106.63146967592753!3d10.743907259791074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752e794ceeb2e7%3A0x60feca181d4f1dd3!2zVHLGsOG7nW5nIENhbyDEkeG6s25nIFRy4bqnbiDEkOG6oWkgTmdoxKlh!5e0!3m2!1svi!2s!4v1796282158073!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <p class="ct-mapnote">📍 Trường Cao Đẳng Trần Đại Nghĩa – 215 Nguyễn Văn Luông, Phường Bình Phú, TP. Hồ Chí Minh</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="site-footer"></div>
+    <script src="js/product.js"></script>
+    <script>let trang = "contact";</script>
+    <script src="js/common.js"></script>
+    <script>
+        // điền thông tin liên hệ từ biến SITE trong common.js
+        document.getElementById("ctDiaChi").innerText = SITE.diachi;
+        document.getElementById("ctTel").innerText = SITE.dienthoai;
+        document.getElementById("ctTel").href = "tel:" + SITE.tel;
+        document.getElementById("ctMail").innerText = SITE.email;
+        document.getElementById("ctMail").href = "mailto:" + SITE.email;
+    </script>
+</body>
+</html>
